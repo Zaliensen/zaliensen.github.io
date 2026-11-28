@@ -1,0 +1,1073 @@
+{
+  "conditions": {
+    "records": [
+      {
+        "average_sales_per_client": "964.69",
+        "clients": "1.0",
+        "issues": [],
+        "record_id": "SALES-01",
+        "sales": "964.69",
+        "selected": true,
+        "state": "NY"
+      },
+      {
+        "average_sales_per_client": "219.3",
+        "clients": "4.0",
+        "issues": [],
+        "record_id": "SALES-02",
+        "sales": "877.20",
+        "selected": false,
+        "state": "NJ"
+      },
+      {
+        "average_sales_per_client": "555.45",
+        "clients": "2.0",
+        "issues": [],
+        "record_id": "SALES-03",
+        "sales": "1110.90",
+        "selected": false,
+        "state": "CA"
+      },
+      {
+        "average_sales_per_client": "897.46",
+        "clients": "2.0",
+        "issues": [],
+        "record_id": "SALES-04",
+        "sales": "1794.92",
+        "selected": false,
+        "state": "CA"
+      },
+      {
+        "average_sales_per_client": "399.6366666666666666666666667",
+        "clients": "3.0",
+        "issues": [],
+        "record_id": "SALES-05",
+        "sales": "1198.91",
+        "selected": false,
+        "state": "MA"
+      },
+      {
+        "average_sales_per_client": "42.09",
+        "clients": "4.0",
+        "issues": [],
+        "record_id": "SALES-06",
+        "sales": "168.36",
+        "selected": false,
+        "state": "TX"
+      },
+      {
+        "average_sales_per_client": "555.5366666666666666666666667",
+        "clients": "3.0",
+        "issues": [],
+        "record_id": "SALES-07",
+        "sales": "1666.61",
+        "selected": true,
+        "state": "NY"
+      },
+      {
+        "average_sales_per_client": "910.29",
+        "clients": "1.0",
+        "issues": [],
+        "record_id": "SALES-08",
+        "sales": "910.29",
+        "selected": true,
+        "state": "NY"
+      },
+      {
+        "average_sales_per_client": "315.845",
+        "clients": "2.0",
+        "issues": [],
+        "record_id": "SALES-09",
+        "sales": "631.69",
+        "selected": true,
+        "state": "NY"
+      },
+      {
+        "average_sales_per_client": "765.32",
+        "clients": "1.0",
+        "issues": [],
+        "record_id": "SALES-10",
+        "sales": "765.32",
+        "selected": false,
+        "state": "VT"
+      },
+      {
+        "average_sales_per_client": "668.34",
+        "clients": "2.0",
+        "issues": [],
+        "record_id": "SALES-11",
+        "sales": "1336.68",
+        "selected": false,
+        "state": "AZ"
+      },
+      {
+        "average_sales_per_client": "709.16",
+        "clients": "1.0",
+        "issues": [],
+        "record_id": "SALES-12",
+        "sales": "709.16",
+        "selected": false,
+        "state": "CT"
+      },
+      {
+        "average_sales_per_client": "332.58",
+        "clients": "1.0",
+        "issues": [],
+        "record_id": "SALES-13",
+        "sales": "332.58",
+        "selected": true,
+        "state": "NY"
+      },
+      {
+        "average_sales_per_client": "911.44",
+        "clients": "1.0",
+        "issues": [],
+        "record_id": "SALES-14",
+        "sales": "911.44",
+        "selected": true,
+        "state": "NY"
+      },
+      {
+        "average_sales_per_client": "97.3725",
+        "clients": "4.0",
+        "issues": [],
+        "record_id": "SALES-15",
+        "sales": "389.49",
+        "selected": false,
+        "state": "AZ"
+      },
+      {
+        "average_sales_per_client": "711.1933333333333333333333333",
+        "clients": "3.0",
+        "issues": [],
+        "record_id": "SALES-16",
+        "sales": "2133.58",
+        "selected": false,
+        "state": "CA"
+      },
+      {
+        "average_sales_per_client": "48.8625",
+        "clients": "4.0",
+        "issues": [],
+        "record_id": "SALES-17",
+        "sales": "195.45",
+        "selected": false,
+        "state": "NJ"
+      },
+      {
+        "average_sales_per_client": "277.0933333333333333333333333",
+        "clients": "3.0",
+        "issues": [],
+        "record_id": "SALES-18",
+        "sales": "831.28",
+        "selected": false,
+        "state": "NJ"
+      },
+      {
+        "average_sales_per_client": "446.945",
+        "clients": "2.0",
+        "issues": [],
+        "record_id": "SALES-19",
+        "sales": "893.89",
+        "selected": false,
+        "state": "TX"
+      },
+      {
+        "average_sales_per_client": "757.0166666666666666666666667",
+        "clients": "3.0",
+        "issues": [],
+        "record_id": "SALES-20",
+        "sales": "2271.05",
+        "selected": false,
+        "state": "TX"
+      }
+    ],
+    "summary": {
+      "selected_one_client_records": 4,
+      "selected_records": 6,
+      "selected_sales": "5417.30",
+      "selected_state": "NY",
+      "status": "CALCULATED",
+      "unavailable_records": 0
+    }
+  },
+  "context": "Coursework review edition: identities replaced; exercise numeric inputs preserved.",
+  "cosmetics": {
+    "assumption": "Price times reported quantity is a comparison model, not a correction of the historical facts. Both inputs and stored totals remain visible; no unsupported value is overwritten.",
+    "records": [
+      {
+        "issues": [],
+        "price_times_quantity": "1906.18",
+        "product_code": "51993Masc",
+        "quantity": "191.0",
+        "record_id": "COS-01",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Candy's Beauty Supply",
+        "stored_total": "1906.18",
+        "unit_price": "9.98"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "217.35",
+        "product_code": "49631Foun",
+        "quantity": "15.0",
+        "record_id": "COS-02",
+        "review_minus_reported": "14.87",
+        "status": "REVIEW",
+        "store": "Rockland's",
+        "stored_total": "202.48",
+        "unit_price": "14.49"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "5108.92",
+        "product_code": "42292Glos",
+        "quantity": "758.0",
+        "record_id": "COS-03",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Rudiger Pharmacy",
+        "stored_total": "5108.92",
+        "unit_price": "6.74"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "1758.68",
+        "product_code": "86661Shad",
+        "quantity": "308.0",
+        "record_id": "COS-04",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Elizabethtown Supply",
+        "stored_total": "1758.68",
+        "unit_price": "5.71"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "39.70",
+        "product_code": "49541Eyel",
+        "quantity": "5.0",
+        "record_id": "COS-05",
+        "review_minus_reported": "-57.30",
+        "status": "REVIEW",
+        "store": "Rockland's",
+        "stored_total": "97.00",
+        "unit_price": "7.94"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "9132.61",
+        "product_code": "58337Foun",
+        "quantity": "673.0",
+        "record_id": "COS-06",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Candy's Beauty Supply",
+        "stored_total": "9132.61",
+        "unit_price": "13.57"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "795.24",
+        "product_code": "40014Masc",
+        "quantity": "94.0",
+        "record_id": "COS-07",
+        "review_minus_reported": "-0.00",
+        "status": "MATCH",
+        "store": "Elizabethtown Supply",
+        "stored_total": "795.24",
+        "unit_price": "8.46"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "1659.45",
+        "product_code": "86139Lips",
+        "quantity": "299.0",
+        "record_id": "COS-08",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Candy's Beauty Supply",
+        "stored_total": "1659.45",
+        "unit_price": "5.55"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "950.30",
+        "product_code": "69601Exfo",
+        "quantity": "86.0",
+        "record_id": "COS-09",
+        "review_minus_reported": "-1442.20",
+        "status": "REVIEW",
+        "store": "Rockland's",
+        "stored_total": "2392.50",
+        "unit_price": "11.05"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "144.02",
+        "product_code": "25331Glos",
+        "quantity": "19.0",
+        "record_id": "COS-10",
+        "review_minus_reported": "-1137.00",
+        "status": "REVIEW",
+        "store": "Rockland's",
+        "stored_total": "1281.02",
+        "unit_price": "7.58"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "8307.25",
+        "product_code": "85021Foun",
+        "quantity": "707.0",
+        "record_id": "COS-11",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Rudiger Pharmacy",
+        "stored_total": "8307.25",
+        "unit_price": "11.75"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "5047.95",
+        "product_code": "69030Masc",
+        "quantity": "461.0",
+        "record_id": "COS-12",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Elizabethtown Supply",
+        "stored_total": "5047.95",
+        "unit_price": "10.95"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "914.94",
+        "product_code": "13230Masc",
+        "quantity": "78.0",
+        "record_id": "COS-13",
+        "review_minus_reported": "895.00",
+        "status": "REVIEW",
+        "store": "Rockland's",
+        "stored_total": "19.94",
+        "unit_price": "11.73"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "2957.04",
+        "product_code": "91559Eyel",
+        "quantity": "444.0",
+        "record_id": "COS-14",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Candy's Beauty Supply",
+        "stored_total": "2957.04",
+        "unit_price": "6.66"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "9611.82",
+        "product_code": "62289Masc",
+        "quantity": "797.0",
+        "record_id": "COS-15",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Elizabethtown Supply",
+        "stored_total": "9611.82",
+        "unit_price": "12.06"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "4597.25",
+        "product_code": "64762Foun",
+        "quantity": "355.0",
+        "record_id": "COS-16",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Rudiger Pharmacy",
+        "stored_total": "4597.25",
+        "unit_price": "12.95"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "3036.88",
+        "product_code": "52341Foun",
+        "quantity": "232.0",
+        "record_id": "COS-17",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Elizabethtown Supply",
+        "stored_total": "3036.88",
+        "unit_price": "13.09"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "8105.78",
+        "product_code": "68713Exfo",
+        "quantity": "514.0",
+        "record_id": "COS-18",
+        "review_minus_reported": "5000.00",
+        "status": "REVIEW",
+        "store": "Rockland's",
+        "stored_total": "3105.78",
+        "unit_price": "15.77"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "2233.98",
+        "product_code": "35073Foun",
+        "quantity": "189.0",
+        "record_id": "COS-19",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Elizabethtown Supply",
+        "stored_total": "2233.98",
+        "unit_price": "11.82"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "6967.62",
+        "product_code": "17691Masc",
+        "quantity": "621.0",
+        "record_id": "COS-20",
+        "review_minus_reported": "-0.00",
+        "status": "MATCH",
+        "store": "Elizabethtown Supply",
+        "stored_total": "6967.62",
+        "unit_price": "11.22"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "3227.00",
+        "product_code": "03485Eyel",
+        "quantity": "461.0",
+        "record_id": "COS-21",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Rudiger Pharmacy",
+        "stored_total": "3227.00",
+        "unit_price": "7.00"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "1753.46",
+        "product_code": "26156Foun",
+        "quantity": "146.0",
+        "record_id": "COS-22",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Candy's Beauty Supply",
+        "stored_total": "1753.46",
+        "unit_price": "12.01"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "3455.64",
+        "product_code": "75112Foun",
+        "quantity": "261.0",
+        "record_id": "COS-23",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Elizabethtown Supply",
+        "stored_total": "3455.64",
+        "unit_price": "13.24"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "6062.14",
+        "product_code": "96799Foun",
+        "quantity": "602.0",
+        "record_id": "COS-24",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Rudiger Pharmacy",
+        "stored_total": "6062.14",
+        "unit_price": "10.07"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "974.25",
+        "product_code": "20559Shad",
+        "quantity": "225.0",
+        "record_id": "COS-25",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Elizabethtown Supply",
+        "stored_total": "974.25",
+        "unit_price": "4.33"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "12762.36",
+        "product_code": "32729Masc",
+        "quantity": "972.0",
+        "record_id": "COS-26",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Elizabethtown Supply",
+        "stored_total": "12762.36",
+        "unit_price": "13.13"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "6132.28",
+        "product_code": "63094Exfo",
+        "quantity": "362.0",
+        "record_id": "COS-27",
+        "review_minus_reported": "-0.00",
+        "status": "MATCH",
+        "store": "Candy's Beauty Supply",
+        "stored_total": "6132.28",
+        "unit_price": "16.94"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "5780.04",
+        "product_code": "61207Foun",
+        "quantity": "588.0",
+        "record_id": "COS-28",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Rudiger Pharmacy",
+        "stored_total": "5780.04",
+        "unit_price": "9.83"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "5695.95",
+        "product_code": "17269Masc",
+        "quantity": "381.0",
+        "record_id": "COS-29",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Rockland's",
+        "stored_total": "5695.95",
+        "unit_price": "14.95"
+      },
+      {
+        "issues": [],
+        "price_times_quantity": "15671.28",
+        "product_code": "15143Exfo",
+        "quantity": "782.0",
+        "record_id": "COS-30",
+        "review_minus_reported": "0.00",
+        "status": "MATCH",
+        "store": "Rudiger Pharmacy",
+        "stored_total": "15671.28",
+        "unit_price": "20.04"
+      }
+    ],
+    "stores": [
+      {
+        "price_times_quantity": "23541.02",
+        "records": 6,
+        "review_minus_reported": "0.00",
+        "review_records": 0,
+        "store": "Candy's Beauty Supply",
+        "stored_total": "23541.02",
+        "unknown_records": 0
+      },
+      {
+        "price_times_quantity": "46644.42",
+        "records": 10,
+        "review_minus_reported": "0.00",
+        "review_records": 0,
+        "store": "Elizabethtown Supply",
+        "stored_total": "46644.42",
+        "unknown_records": 0
+      },
+      {
+        "price_times_quantity": "16068.04",
+        "records": 7,
+        "review_minus_reported": "3273.37",
+        "review_records": 6,
+        "store": "Rockland's",
+        "stored_total": "12794.67",
+        "unknown_records": 0
+      },
+      {
+        "price_times_quantity": "48753.88",
+        "records": 7,
+        "review_minus_reported": "0.00",
+        "review_records": 0,
+        "store": "Rudiger Pharmacy",
+        "stored_total": "48753.88",
+        "unknown_records": 0
+      }
+    ],
+    "summary": {
+      "price_times_quantity": "135007.36",
+      "records": 30,
+      "review_records": 6,
+      "status": "REVIEW",
+      "stored_total": "131733.99",
+      "unknown_records": 0
+    }
+  },
+  "edition": "2026-11-28",
+  "payroll": {
+    "method": {
+      "lookup": "Exact synthetic record ID; names are display labels, not join keys.",
+      "median_rate": "100.5",
+      "review_rule": "New review-edition heuristic: rates strictly greater than twice the median supplied rate require units/source confirmation. Preserve the supplied value and show its arithmetic provisionally. A lower rate is not independently verified.",
+      "review_threshold": "201.0"
+    },
+    "records": [
+      {
+        "hours": "39.0",
+        "issues": [],
+        "label": "Record A",
+        "modeled_pay": "3919.50",
+        "rate": "100.5",
+        "record_id": "SYN-001",
+        "status": "CALCULATED"
+      },
+      {
+        "hours": "46.0",
+        "issues": [],
+        "label": "Record B",
+        "modeled_pay": "3450.00",
+        "rate": "75.0",
+        "record_id": "SYN-002",
+        "status": "CALCULATED"
+      },
+      {
+        "hours": "44.0",
+        "issues": [],
+        "label": "Record C",
+        "modeled_pay": "6600.00",
+        "rate": "150.0",
+        "record_id": "SYN-003",
+        "status": "CALCULATED"
+      },
+      {
+        "hours": "42.0",
+        "issues": [],
+        "label": "Record D",
+        "modeled_pay": "2730.00",
+        "rate": "65.0",
+        "record_id": "SYN-004",
+        "status": "CALCULATED"
+      },
+      {
+        "hours": "29.5",
+        "issues": [
+          "REVIEW_RATE_UNITS"
+        ],
+        "label": "Record E",
+        "modeled_pay": "88500.00",
+        "rate": "3000.0",
+        "record_id": "SYN-005",
+        "status": "REVIEW"
+      }
+    ],
+    "summary": {
+      "complete_pay_total": "105199.50",
+      "known_pay_total": "105199.50",
+      "records": 5,
+      "review_records": 1,
+      "status": "REVIEW",
+      "unknown_records": 0
+    }
+  },
+  "products": {
+    "records": [
+      {
+        "modeled_profit": "12.50",
+        "product_id": "PROD-01",
+        "revenue": "62.50",
+        "status": "CALCULATED"
+      },
+      {
+        "modeled_profit": "31.25",
+        "product_id": "PROD-02",
+        "revenue": "125.00",
+        "status": "CALCULATED"
+      },
+      {
+        "modeled_profit": "25.50",
+        "product_id": "PROD-03",
+        "revenue": "127.50",
+        "status": "CALCULATED"
+      },
+      {
+        "modeled_profit": "72.00",
+        "product_id": "PROD-04",
+        "revenue": "240.00",
+        "status": "CALCULATED"
+      },
+      {
+        "modeled_profit": "15.00",
+        "product_id": "PROD-05",
+        "revenue": "100.00",
+        "status": "CALCULATED"
+      }
+    ],
+    "summary": {
+      "known_modeled_profit": "156.25",
+      "known_revenue": "655.00",
+      "status": "CALCULATED",
+      "unknown_records": 0
+    }
+  },
+  "transactions": {
+    "groups": [
+      {
+        "average_revenue": "62.20",
+        "condition": "quantity=1",
+        "count": 25,
+        "revenue": "1555.00"
+      },
+      {
+        "average_revenue": "205.8695652173913043478260870",
+        "condition": "quantity>1",
+        "count": 23,
+        "revenue": "4735.00"
+      }
+    ],
+    "records": [
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-001",
+        "reported_revenue": "100.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-002",
+        "reported_revenue": "120.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-003",
+        "reported_revenue": "110.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-004",
+        "reported_revenue": "80.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "3.0",
+        "record_id": "TX-005",
+        "reported_revenue": "400.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-006",
+        "reported_revenue": "90.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "2.0",
+        "record_id": "TX-007",
+        "reported_revenue": "250.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-008",
+        "reported_revenue": "70.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "4.0",
+        "record_id": "TX-009",
+        "reported_revenue": "540.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-010",
+        "reported_revenue": "100.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-011",
+        "reported_revenue": "100.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "3.0",
+        "record_id": "TX-012",
+        "reported_revenue": "220.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "6.0",
+        "record_id": "TX-013",
+        "reported_revenue": "460.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-014",
+        "reported_revenue": "20.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-015",
+        "reported_revenue": "50.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "2.0",
+        "record_id": "TX-016",
+        "reported_revenue": "175.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-017",
+        "reported_revenue": "30.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "2.0",
+        "record_id": "TX-018",
+        "reported_revenue": "260.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "2.0",
+        "record_id": "TX-019",
+        "reported_revenue": "190.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-020",
+        "reported_revenue": "20.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-021",
+        "reported_revenue": "50.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "3.0",
+        "record_id": "TX-022",
+        "reported_revenue": "150.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-023",
+        "reported_revenue": "80.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "2.0",
+        "record_id": "TX-024",
+        "reported_revenue": "95.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-025",
+        "reported_revenue": "50.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "2.0",
+        "record_id": "TX-026",
+        "reported_revenue": "110.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "2.0",
+        "record_id": "TX-027",
+        "reported_revenue": "75.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "4.0",
+        "record_id": "TX-028",
+        "reported_revenue": "200.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "3.0",
+        "record_id": "TX-029",
+        "reported_revenue": "210.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-030",
+        "reported_revenue": "45.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-031",
+        "reported_revenue": "15.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-032",
+        "reported_revenue": "25.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "2.0",
+        "record_id": "TX-033",
+        "reported_revenue": "85.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-034",
+        "reported_revenue": "40.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "4.0",
+        "record_id": "TX-035",
+        "reported_revenue": "170.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "3.0",
+        "record_id": "TX-036",
+        "reported_revenue": "90.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-037",
+        "reported_revenue": "60.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-038",
+        "reported_revenue": "60.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "2.0",
+        "record_id": "TX-039",
+        "reported_revenue": "75.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "3.0",
+        "record_id": "TX-040",
+        "reported_revenue": "125.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-041",
+        "reported_revenue": "80.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "3.0",
+        "record_id": "TX-042",
+        "reported_revenue": "105.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-043",
+        "reported_revenue": "35.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "8.0",
+        "record_id": "TX-044",
+        "reported_revenue": "400.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "2.0",
+        "record_id": "TX-045",
+        "reported_revenue": "150.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-046",
+        "reported_revenue": "60.00"
+      },
+      {
+        "group": "quantity>1",
+        "issues": [],
+        "quantity": "3.0",
+        "record_id": "TX-047",
+        "reported_revenue": "200.00"
+      },
+      {
+        "group": "quantity=1",
+        "issues": [],
+        "quantity": "1.0",
+        "record_id": "TX-048",
+        "reported_revenue": "65.00"
+      }
+    ],
+    "summary": {
+      "classified": 48,
+      "classified_revenue": "6290.00",
+      "records": 48,
+      "status": "CALCULATED",
+      "unclassified": 0
+    }
+  }
+}
