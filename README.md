@@ -2,12 +2,15 @@
 
 Public portfolio source for Zachary Halaby, designed for GitHub Pages at the repository root on `main`.
 
-The site presents classroom workflow design, technical work, research and a synthetic reporting example. Project notes distinguish preserved implementations, reduced demonstrations, reconstructed interfaces and documentation-only references. Classroom projects credit Zachary Halaby as creator and workflow designer, developed and iterated with AI coding assistance.
+The site presents 31 distinct entries across classroom software, liquidity research, data workflows, Solidity coursework and other engineering/research prototypes. Project notes distinguish preserved implementations, reduced demonstrations, reconstructed interfaces and documentation-only references. Classroom projects credit Zachary Halaby as creator and workflow designer, developed and iterated with AI coding assistance.
 
 - [Primary GitHub profile](https://github.com/Zaliensen)
 - [Classroom source collection](https://github.com/Zaliensen/classroom-workflows)
+- [Liquidity research source and synthetic review dashboard](https://github.com/Zaliensen/liquidity-rewards-research)
+- [Original Solidity voting dApp](https://github.com/Zaliensen/Week4dapp/tree/master)
+- [Original Solidity final project](https://github.com/Encode-SolidityBootcamp-Q2-Group9/finalProject/tree/master)
 
-The primary reading path is Literacy Instruction and Response Tracking, Interactive Learning and Task Sequencing, then Synthetic Operational Reporting. Other work stays grouped as supporting demonstrations, source notes or work-in-progress prototypes. The classroom setting is Smartboard touch use; keyboard interaction is a backup.
+Four featured projects introduce response tracking, liquidity research, guided task sequencing and synthetic reporting. The full catalog has dedicated filters and visible groups for smart contracts, data/research and other engineering prototypes, followed by additional classroom work and ongoing prototypes. Original team-source links point directly to the substantive branches; local review changes are not presented as changes in those historical repos. The classroom setting is Smartboard touch use; keyboard interaction is a backup.
 
 ## Hosting and local preview
 
